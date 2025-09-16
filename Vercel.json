@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://aura-ai-be3509e5.base44.app/$1",
+      "permanent": true
+    }
+  ]
+}
